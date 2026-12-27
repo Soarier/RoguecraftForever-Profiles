@@ -9,8 +9,6 @@
 
 This is just my preference for playing.
 
-![Soariers Combat Rogue in the game](https://github.com/user-attachments/assets/c38c5969-d109-43d9-898f-cf171a95a1b5)
-
 ## Settings text
 
 Copy everything in the box, then type `/rcf import` in the game.
